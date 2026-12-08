@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
-[![Competition](https://img.shields.io/badge/Competition-One%20Packet%2C%20One%20Genius%20Upgrade-blue)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![Rank](https://img.shields.io/badge/Rank-1st-brightgreen)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![Reward](https://img.shields.io/badge/Reward-%242-gold)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![Competition](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![Rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/Wanxt27/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-entry/rank.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![Reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/Wanxt27/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8-entry/reward.svg)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 A make.fun entry for **One Packet, One Genius Upgrade** ($2, winner takes all):
 one vivid sentence naming the single best real-world upgrade that turns a
